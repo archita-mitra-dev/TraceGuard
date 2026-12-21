@@ -1,0 +1,4 @@
+<testsuite name="checkout" timestamp="2026-12-01T10:00:00Z">
+  <testcase classname="shop.CartTest" name="adds_item" time="0.12"/>
+  <testcase classname="shop.CartTest" name="applies_coupon" time="0.30"><failure message="expected 90, got 100"/></testcase>
+</testsuite>

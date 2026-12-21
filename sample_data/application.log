@@ -1,0 +1,861 @@
+2024-05-01 08:00:20,374 - api.payments - ERROR - Payment gateway timeout after 5000ms for order 2542 request_id=req-1612dd27
+2024-05-01 08:03:07,573 - api.orders - INFO - Request completed in 177ms request_id=req-536b3216
+2024-05-01 08:03:07,437 - api.orders - INFO - Request completed in 292ms request_id=req-aeeb9757
+2024-05-01 08:05:31,985 - api.orders - INFO - Request completed in 40ms request_id=req-2aabfe22
+2024-05-01 08:06:41,841 - api.orders - INFO - Request completed in 368ms request_id=req-e9cb0eb5
+2024-05-01 08:06:41,060 - api.orders - INFO - Request completed in 272ms request_id=req-6947ccf2
+2024-05-01 08:07:35,425 - api.orders - INFO - Request completed in 381ms request_id=req-bc742547
+2024-05-01 08:07:35,186 - api.db - ERROR - Database connection failed for host db-03 request_id=req-8904dba4
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 08:08:03,817 - api.orders - INFO - Request completed in 368ms request_id=req-cccc3fc1
+2024-05-01 08:11:23,118 - api.orders - INFO - Request completed in 82ms request_id=req-feff9243
+2024-05-01 08:12:13,150 - api.orders - INFO - Request completed in 205ms request_id=req-0928b5b7
+2024-05-01 08:12:13,337 - api.orders - INFO - Request completed in 277ms request_id=req-767c76fb
+2024-05-01 08:13:38,827 - api.orders - INFO - Request completed in 248ms request_id=req-bb2737f6
+2024-05-01 08:13:38,818 - worker.jobs - WARNING - Memory usage high: 868 MB of 1024 MB
+2024-05-01 08:14:46,411 - api.orders - INFO - Request completed in 257ms request_id=req-255404e4
+2024-05-01 08:15:35,665 - api.db - ERROR - Database connection failed for host db-03 request_id=req-34d66086
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 08:17:52,846 - api.orders - INFO - Request completed in 235ms request_id=req-440e5045
+2024-05-01 08:17:52,742 - api.orders - INFO - Request completed in 336ms request_id=req-31af3176
+2024-05-01 08:19:44,520 - api.orders - INFO - Request completed in 251ms request_id=req-f786e4d3
+2024-05-01 08:21:09,990 - api.orders - INFO - Request completed in 90ms request_id=req-e73cf575
+2024-05-01 08:22:05,019 - api.orders - INFO - Request completed in 207ms request_id=req-aee0ca92
+2024-05-01 08:22:05,995 - api.orders - INFO - Request completed in 137ms request_id=req-32881584
+2024-05-01 08:23:34,506 - api.orders - INFO - Request completed in 312ms request_id=req-a2815d28
+2024-05-01 08:23:34,090 - api.orders - INFO - Request completed in 344ms request_id=req-827283e0
+2024-05-01 08:24:33,960 - api.orders - INFO - Request completed in 142ms request_id=req-35815699
+2024-05-01 08:24:33,296 - api.orders - INFO - Request completed in 125ms request_id=req-e58b0810
+2024-05-01 08:26:56,315 - api.orders - INFO - Request completed in 279ms request_id=req-67a64cb1
+2024-05-01 08:26:56,758 - api.db - ERROR - Database connection failed for host db-03 request_id=req-8d512c97
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 08:26:56,275 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 3581 request_id=req-e08baa71
+2024-05-01 08:27:00,085 - api.orders - INFO - Request completed in 215ms request_id=req-f8670282
+2024-05-01 08:28:05,873 - api.orders - INFO - Request completed in 290ms request_id=req-4caf4941
+2024-05-01 08:28:05,913 - api.orders - INFO - Request completed in 386ms request_id=req-d4072014
+2024-05-01 08:29:01,697 - api.orders - INFO - Request completed in 292ms request_id=req-7f80e222
+2024-05-01 08:29:01,258 - api.orders - INFO - Request completed in 262ms request_id=req-28767efc
+2024-05-01 08:31:39,012 - api.orders - INFO - Request completed in 88ms request_id=req-f1f836f9
+2024-05-01 08:31:39,475 - api.orders - INFO - Request completed in 166ms request_id=req-ee3692f0
+2024-05-01 08:33:47,975 - api.orders - INFO - Request completed in 154ms request_id=req-b483b7ff
+2024-05-01 08:33:47,003 - api.orders - INFO - Request completed in 101ms request_id=req-fec94dbc
+2024-05-01 08:33:47,122 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 7525 request_id=req-6098b2cc
+2024-05-01 08:34:27,287 - api.orders - INFO - Request completed in 44ms request_id=req-319478da
+2024-05-01 08:35:40,562 - api.orders - INFO - Request completed in 303ms request_id=req-621de49f
+2024-05-01 08:36:19,756 - api.orders - INFO - Request completed in 398ms request_id=req-8c79fc35
+2024-05-01 08:37:28,437 - api.orders - INFO - Request completed in 250ms request_id=req-46725a2a
+2024-05-01 08:38:26,763 - api.orders - INFO - Request completed in 231ms request_id=req-6c8a1f8b
+2024-05-01 08:41:37,074 - api.orders - INFO - Request completed in 20ms request_id=req-cee73744
+2024-05-01 08:42:48,564 - api.orders - INFO - Request completed in 63ms request_id=req-10471948
+2024-05-01 08:43:37,471 - worker.jobs - WARNING - Memory usage high: 857 MB of 1024 MB
+2024-05-01 08:44:19,906 - api.db - ERROR - Database connection failed for host db-02 request_id=req-d287db7f
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 08:46:12,236 - api.orders - INFO - Request completed in 119ms request_id=req-e7893f57
+2024-05-01 08:47:03,145 - api.db - ERROR - Database connection failed for host db-03 request_id=req-d115cea3
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 08:48:59,032 - api.orders - INFO - Request completed in 259ms request_id=req-9cbae530
+2024-05-01 08:48:59,359 - api.orders - INFO - Request completed in 61ms request_id=req-d36cb9d2
+2024-05-01 08:49:23,031 - api.orders - INFO - Request completed in 262ms request_id=req-d7c1c1e2
+2024-05-01 08:49:23,263 - api.orders - INFO - Request completed in 51ms request_id=req-62ab8a18
+2024-05-01 08:50:38,024 - api.orders - INFO - Request completed in 53ms request_id=req-73fec8df
+2024-05-01 08:50:38,187 - api.orders - INFO - Request completed in 274ms request_id=req-0947aaeb
+2024-05-01 08:53:31,177 - api.orders - INFO - Request completed in 248ms request_id=req-74de7399
+2024-05-01 08:53:31,381 - api.orders - INFO - Request completed in 157ms request_id=req-886e7577
+2024-05-01 08:54:15,236 - api.orders - INFO - Request completed in 289ms request_id=req-3e130f7e
+2024-05-01 08:54:15,897 - api.orders - INFO - Request completed in 40ms request_id=req-9731662b
+2024-05-01 08:56:21,834 - api.auth - WARNING - Invalid token for user 'bob' request_id=req-0adb5926
+2024-05-01 08:59:42,976 - api.orders - INFO - Request completed in 233ms request_id=req-19bdd0b6
+2024-05-01 09:02:39,516 - api.orders - INFO - Request completed in 397ms request_id=req-54b95523
+2024-05-01 09:08:53,683 - api.orders - INFO - Request completed in 39ms request_id=req-a3ce9d97
+2024-05-01 09:08:53,376 - api.orders - INFO - Request completed in 357ms request_id=req-ee500fe7
+2024-05-01 09:10:32,041 - api.orders - INFO - Request completed in 356ms request_id=req-142a21c4
+2024-05-01 09:10:32,628 - api.orders - INFO - Request completed in 53ms request_id=req-364f9572
+2024-05-01 09:11:57,260 - api.orders - INFO - Request completed in 93ms request_id=req-f687ab16
+2024-05-01 09:12:10,786 - api.orders - INFO - Request completed in 78ms request_id=req-1be38cb8
+2024-05-01 09:14:19,950 - api.orders - INFO - Request completed in 319ms request_id=req-a01749dd
+2024-05-01 09:14:19,135 - api.orders - INFO - Request completed in 44ms request_id=req-f71010b9
+2024-05-01 09:15:13,848 - api.orders - INFO - Request completed in 339ms request_id=req-f54074e3
+2024-05-01 09:17:28,751 - api.orders - INFO - Request completed in 285ms request_id=req-f750110c
+2024-05-01 09:17:28,059 - api.orders - INFO - Request completed in 101ms request_id=req-3064d6d5
+2024-05-01 09:18:30,006 - api.orders - INFO - Request completed in 295ms request_id=req-cde2e573
+2024-05-01 09:18:30,039 - api.orders - INFO - Request completed in 349ms request_id=req-3a818d89
+2024-05-01 09:18:30,926 - worker.jobs - WARNING - Memory usage high: 846 MB of 1024 MB
+2024-05-01 09:19:54,681 - api.orders - INFO - Request completed in 374ms request_id=req-ff00d796
+2024-05-01 09:19:54,079 - api.orders - INFO - Request completed in 319ms request_id=req-5410335b
+2024-05-01 09:19:54,713 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 1698 request_id=req-212b62c3
+2024-05-01 09:20:54,844 - api.orders - INFO - Request completed in 64ms request_id=req-9f34369a
+2024-05-01 09:20:54,021 - api.orders - INFO - Request completed in 153ms request_id=req-b891baf9
+2024-05-01 09:20:54,031 - api.db - ERROR - Database connection failed for host db-02 request_id=req-d3bf1629
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 09:20:54,780 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 5724 request_id=req-10bf3f5f
+2024-05-01 09:22:07,502 - api.orders - INFO - Request completed in 61ms request_id=req-3ab3cc2d
+2024-05-01 09:22:07,380 - api.orders - INFO - Request completed in 32ms request_id=req-698d5c7e
+2024-05-01 09:23:37,159 - api.orders - INFO - Request completed in 287ms request_id=req-ea5ee874
+2024-05-01 09:24:48,158 - api.orders - INFO - Request completed in 336ms request_id=req-47ab57a6
+2024-05-01 09:24:48,104 - api.orders - INFO - Request completed in 393ms request_id=req-536c4499
+2024-05-01 09:25:24,012 - api.orders - INFO - Request completed in 37ms request_id=req-cd79e048
+2024-05-01 09:26:36,431 - api.orders - INFO - Request completed in 351ms request_id=req-7753eda8
+2024-05-01 09:26:36,916 - api.orders - INFO - Request completed in 70ms request_id=req-d7c58dfe
+2024-05-01 09:27:57,796 - api.orders - INFO - Request completed in 187ms request_id=req-0cf31865
+2024-05-01 09:27:57,531 - api.orders - INFO - Request completed in 122ms request_id=req-b3e6f0ba
+2024-05-01 09:29:24,013 - api.orders - INFO - Request completed in 51ms request_id=req-2ddb8379
+2024-05-01 09:30:25,168 - api.orders - INFO - Request completed in 128ms request_id=req-426f74bd
+2024-05-01 09:32:11,824 - api.orders - INFO - Request completed in 21ms request_id=req-8b79affd
+2024-05-01 09:34:33,596 - api.orders - INFO - Request completed in 344ms request_id=req-00629834
+2024-05-01 09:35:25,624 - api.orders - INFO - Request completed in 105ms request_id=req-296f62e3
+2024-05-01 09:35:25,429 - api.orders - INFO - Request completed in 155ms request_id=req-74ff1fe4
+2024-05-01 09:36:10,712 - api.orders - INFO - Request completed in 259ms request_id=req-f9ebdd25
+2024-05-01 09:36:10,698 - api.payments - ERROR - Payment gateway timeout after 5000ms for order 1751 request_id=req-a3ff416d
+2024-05-01 09:37:23,797 - api.orders - INFO - Request completed in 262ms request_id=req-69dad819
+2024-05-01 09:38:32,670 - api.orders - INFO - Request completed in 124ms request_id=req-f3a6a942
+2024-05-01 09:39:03,111 - api.orders - INFO - Request completed in 173ms request_id=req-016f1c42
+2024-05-01 09:40:11,805 - worker.jobs - WARNING - Memory usage high: 815 MB of 1024 MB
+2024-05-01 09:41:41,509 - api.orders - INFO - Request completed in 47ms request_id=req-13dce20c
+2024-05-01 09:41:41,159 - api.orders - INFO - Request completed in 357ms request_id=req-fd32f640
+2024-05-01 09:41:41,124 - api.db - ERROR - Database connection failed for host db-03 request_id=req-2634f087
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 09:42:47,876 - api.orders - INFO - Request completed in 375ms request_id=req-429fe811
+2024-05-01 09:42:47,904 - api.orders - INFO - Request completed in 27ms request_id=req-2c995f1a
+2024-05-01 09:44:24,803 - api.orders - INFO - Request completed in 159ms request_id=req-a981a049
+2024-05-01 09:45:49,274 - api.auth - WARNING - Invalid token for user 'carol' request_id=req-d519448f
+2024-05-01 09:46:35,205 - api.orders - INFO - Request completed in 215ms request_id=req-791ce680
+2024-05-01 09:47:14,533 - api.orders - INFO - Request completed in 316ms request_id=req-8af66662
+2024-05-01 09:49:23,806 - api.orders - INFO - Request completed in 257ms request_id=req-24a0b803
+2024-05-01 09:49:23,497 - api.orders - INFO - Request completed in 309ms request_id=req-688d3e48
+2024-05-01 09:49:23,570 - worker.jobs - WARNING - Memory usage high: 788 MB of 1024 MB
+2024-05-01 09:50:14,979 - api.orders - INFO - Request completed in 65ms request_id=req-c5e5b775
+2024-05-01 09:50:14,963 - api.orders - INFO - Request completed in 151ms request_id=req-b1018f13
+2024-05-01 09:51:37,107 - api.orders - INFO - Request completed in 354ms request_id=req-fab8c3bf
+2024-05-01 09:52:29,818 - api.orders - INFO - Request completed in 119ms request_id=req-1572b4e3
+2024-05-01 09:52:29,862 - api.orders - INFO - Request completed in 217ms request_id=req-02eaa7f3
+2024-05-01 09:54:01,859 - api.orders - INFO - Request completed in 312ms request_id=req-9a58f3ae
+2024-05-01 09:56:23,244 - api.orders - INFO - Request completed in 153ms request_id=req-73c9d519
+2024-05-01 09:58:02,283 - api.orders - INFO - Request completed in 131ms request_id=req-54575622
+2024-05-01 09:59:42,831 - api.orders - INFO - Request completed in 341ms request_id=req-69602d1b
+2024-05-01 09:59:42,885 - api.orders - INFO - Request completed in 347ms request_id=req-f20df487
+2024-05-01 10:01:22,836 - api.orders - INFO - Request completed in 145ms request_id=req-ac193fe0
+2024-05-01 10:01:22,137 - api.orders - INFO - Request completed in 295ms request_id=req-07275539
+2024-05-01 10:01:22,267 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 4196 request_id=req-0e7e3b35
+2024-05-01 10:02:32,124 - api.orders - INFO - Request completed in 76ms request_id=req-3c4774ec
+2024-05-01 10:03:53,037 - api.orders - INFO - Request completed in 289ms request_id=req-c1bac7ad
+2024-05-01 10:03:53,823 - api.orders - INFO - Request completed in 308ms request_id=req-ac1a4b7d
+2024-05-01 10:03:53,543 - api.db - ERROR - Database connection failed for host db-01 request_id=req-52ad6074
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 10:04:02,635 - api.db - ERROR - Database connection failed for host db-03 request_id=req-8813830d
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 10:04:02,355 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 6003 request_id=req-53182e4e
+2024-05-01 10:05:26,280 - api.orders - INFO - Request completed in 167ms request_id=req-729e7c6b
+2024-05-01 10:05:26,310 - api.orders - INFO - Request completed in 300ms request_id=req-ff907a76
+2024-05-01 10:05:26,166 - api.auth - WARNING - Invalid token for user 'carol' request_id=req-7aaf8969
+2024-05-01 10:05:26,068 - worker.jobs - WARNING - Memory usage high: 921 MB of 1024 MB
+2024-05-01 10:06:43,426 - api.orders - INFO - Request completed in 99ms request_id=req-ab4683f8
+2024-05-01 10:06:43,647 - api.orders - INFO - Request completed in 382ms request_id=req-4d30d3fc
+2024-05-01 10:08:18,538 - api.orders - INFO - Request completed in 220ms request_id=req-ca0fce95
+2024-05-01 10:09:52,992 - api.orders - INFO - Request completed in 185ms request_id=req-7a6d0018
+2024-05-01 10:10:27,744 - api.orders - INFO - Request completed in 284ms request_id=req-dceb1be0
+2024-05-01 10:10:27,234 - api.orders - INFO - Request completed in 288ms request_id=req-3dbc46df
+2024-05-01 10:13:32,160 - api.orders - INFO - Request completed in 343ms request_id=req-966d513b
+2024-05-01 10:13:32,314 - worker.jobs - WARNING - Memory usage high: 780 MB of 1024 MB
+2024-05-01 10:14:35,892 - api.orders - INFO - Request completed in 156ms request_id=req-46d34530
+2024-05-01 10:14:35,970 - api.orders - INFO - Request completed in 107ms request_id=req-fed10a47
+2024-05-01 10:16:56,782 - api.orders - INFO - Request completed in 318ms request_id=req-1e177715
+2024-05-01 10:17:19,258 - api.orders - INFO - Request completed in 328ms request_id=req-f27c7d9c
+2024-05-01 10:18:22,007 - api.orders - INFO - Request completed in 115ms request_id=req-9cb3acac
+2024-05-01 10:20:01,247 - api.orders - INFO - Request completed in 99ms request_id=req-42684ee7
+2024-05-01 10:21:13,516 - api.orders - INFO - Request completed in 263ms request_id=req-67e48eb7
+2024-05-01 10:22:05,753 - api.orders - INFO - Request completed in 158ms request_id=req-c0490c25
+2024-05-01 10:22:05,328 - api.orders - INFO - Request completed in 138ms request_id=req-632b9629
+2024-05-01 10:23:54,903 - api.orders - INFO - Request completed in 341ms request_id=req-4850bbd0
+2024-05-01 10:25:45,414 - api.orders - INFO - Request completed in 40ms request_id=req-15d694c1
+2024-05-01 10:25:45,653 - api.orders - INFO - Request completed in 342ms request_id=req-57f8db03
+2024-05-01 10:26:38,997 - api.orders - INFO - Request completed in 44ms request_id=req-731a6b2d
+2024-05-01 10:26:38,765 - api.orders - INFO - Request completed in 221ms request_id=req-782bdeae
+2024-05-01 10:28:35,559 - api.orders - INFO - Request completed in 109ms request_id=req-578715bb
+2024-05-01 10:29:42,722 - api.orders - INFO - Request completed in 141ms request_id=req-70e4b944
+2024-05-01 10:30:10,158 - api.orders - INFO - Request completed in 361ms request_id=req-ec6390bf
+2024-05-01 10:30:10,917 - api.orders - INFO - Request completed in 50ms request_id=req-89639e35
+2024-05-01 10:31:00,085 - api.orders - INFO - Request completed in 268ms request_id=req-a83fdf6a
+<<< corrupted write: 0x9f 0xff >>>
+2024-05-01 10:32:41,668 - api.orders - INFO - Request completed in 148ms request_id=req-72400c49
+2024-05-01 10:32:41,538 - api.orders - INFO - Request completed in 346ms request_id=req-539ac5ba
+2024-05-01 10:35:19,641 - api.orders - INFO - Request completed in 317ms request_id=req-24754ec2
+2024-05-01 10:35:19,490 - api.orders - INFO - Request completed in 245ms request_id=req-66b01d49
+2024-05-01 10:36:00,925 - api.orders - INFO - Request completed in 110ms request_id=req-5c90eb6f
+2024-05-01 10:36:00,529 - api.orders - INFO - Request completed in 185ms request_id=req-ed4c21a9
+2024-05-01 10:37:55,906 - api.orders - INFO - Request completed in 291ms request_id=req-067e24bd
+2024-05-01 10:40:14,713 - api.orders - INFO - Request completed in 313ms request_id=req-32d2e433
+2024-05-01 10:40:14,401 - api.orders - INFO - Request completed in 371ms request_id=req-56f24b1c
+2024-05-01 10:40:14,470 - api.payments - ERROR - Payment gateway timeout after 5000ms for order 4491 request_id=req-934d263b
+2024-05-01 10:41:48,011 - api.orders - INFO - Request completed in 368ms request_id=req-837bbf1b
+2024-05-01 10:41:48,335 - api.orders - INFO - Request completed in 301ms request_id=req-3178b6e0
+2024-05-01 10:41:48,075 - api.auth - WARNING - Invalid token for user 'alice' request_id=req-8549c488
+2024-05-01 10:41:48,154 - worker.jobs - WARNING - Memory usage high: 867 MB of 1024 MB
+2024-05-01 10:42:44,234 - api.orders - INFO - Request completed in 221ms request_id=req-2ba69416
+2024-05-01 10:43:22,343 - api.orders - INFO - Request completed in 23ms request_id=req-fa707e14
+2024-05-01 10:44:22,540 - api.orders - INFO - Request completed in 313ms request_id=req-4136d3b9
+2024-05-01 10:44:22,893 - api.orders - INFO - Request completed in 141ms request_id=req-429ab7bc
+2024-05-01 10:45:32,828 - api.orders - INFO - Request completed in 144ms request_id=req-7b4460ec
+2024-05-01 10:46:19,258 - api.orders - INFO - Request completed in 177ms request_id=req-a26259be
+2024-05-01 10:46:19,438 - api.orders - INFO - Request completed in 373ms request_id=req-2fa58805
+2024-05-01 10:46:19,458 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 7546 request_id=req-69367141
+2024-05-01 10:47:21,005 - api.orders - INFO - Request completed in 89ms request_id=req-680a06aa
+2024-05-01 10:47:21,664 - api.orders - INFO - Request completed in 33ms request_id=req-fca51d12
+2024-05-01 10:48:29,577 - api.db - ERROR - Database connection failed for host db-02 request_id=req-a1da5204
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 10:49:23,551 - api.orders - INFO - Request completed in 196ms request_id=req-4a78f19e
+2024-05-01 10:50:35,671 - api.orders - INFO - Request completed in 71ms request_id=req-b47c2043
+2024-05-01 10:51:23,924 - api.orders - INFO - Request completed in 96ms request_id=req-550b7ef6
+2024-05-01 10:51:23,922 - api.orders - INFO - Request completed in 196ms request_id=req-ce6a0302
+2024-05-01 10:52:24,967 - api.orders - INFO - Request completed in 212ms request_id=req-70808d77
+2024-05-01 10:54:49,842 - api.orders - INFO - Request completed in 89ms request_id=req-992a0f75
+2024-05-01 10:58:32,099 - api.orders - INFO - Request completed in 200ms request_id=req-5ec2daca
+2024-05-01 10:58:32,599 - api.orders - INFO - Request completed in 36ms request_id=req-760147d3
+2024-05-01 10:59:31,151 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 9854 request_id=req-3bf2b672
+2024-05-01 11:00:04,273 - api.payments - ERROR - Payment gateway timeout after 5000ms for order 6941 request_id=req-0a1e9ad8
+2024-05-01 11:01:09,902 - api.orders - INFO - Request completed in 217ms request_id=req-d4078c76
+2024-05-01 11:01:09,415 - api.auth - WARNING - Invalid token for user 'alice' request_id=req-aeae0ffa
+2024-05-01 11:02:15,890 - api.orders - INFO - Request completed in 400ms request_id=req-cb2c8a27
+2024-05-01 11:02:15,268 - api.orders - INFO - Request completed in 155ms request_id=req-fbf742b6
+2024-05-01 11:04:02,370 - api.orders - INFO - Request completed in 215ms request_id=req-d3d48c3b
+2024-05-01 11:05:25,711 - api.orders - INFO - Request completed in 248ms request_id=req-3ef5404b
+2024-05-01 11:06:16,604 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 1945 request_id=req-598a878e
+2024-05-01 11:08:02,384 - api.orders - INFO - Request completed in 246ms request_id=req-b19dd8b7
+2024-05-01 11:08:02,132 - api.orders - INFO - Request completed in 316ms request_id=req-6b26a22e
+2024-05-01 11:10:26,911 - api.orders - INFO - Request completed in 110ms request_id=req-2ecf4076
+2024-05-01 11:11:49,092 - api.orders - INFO - Request completed in 80ms request_id=req-7203f26e
+2024-05-01 11:12:44,863 - api.orders - INFO - Request completed in 233ms request_id=req-4d14aa60
+2024-05-01 11:12:44,281 - api.orders - INFO - Request completed in 295ms request_id=req-82ac89cd
+2024-05-01 11:13:34,206 - api.orders - INFO - Request completed in 176ms request_id=req-416bef4b
+2024-05-01 11:14:46,545 - api.orders - INFO - Request completed in 24ms request_id=req-2da187e9
+2024-05-01 11:15:46,899 - api.orders - INFO - Request completed in 124ms request_id=req-615d3142
+2024-05-01 11:15:46,510 - api.payments - ERROR - Payment gateway timeout after 5000ms for order 3689 request_id=req-7965463e
+2024-05-01 11:19:19,561 - api.orders - INFO - Request completed in 186ms request_id=req-647c1ac4
+2024-05-01 11:21:07,671 - api.orders - INFO - Request completed in 127ms request_id=req-29fb0f26
+2024-05-01 11:21:07,612 - api.orders - INFO - Request completed in 175ms request_id=req-264f8791
+2024-05-01 11:21:07,672 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 3493 request_id=req-915abef7
+2024-05-01 11:22:53,741 - api.orders - INFO - Request completed in 55ms request_id=req-e335ce11
+2024-05-01 11:23:53,383 - api.orders - INFO - Request completed in 59ms request_id=req-5b52a0f9
+2024-05-01 11:24:34,332 - api.orders - INFO - Request completed in 80ms request_id=req-e7518b69
+2024-05-01 11:24:34,130 - api.orders - INFO - Request completed in 124ms request_id=req-773031f6
+2024-05-01 11:25:01,639 - api.orders - INFO - Request completed in 221ms request_id=req-39326771
+2024-05-01 11:26:49,834 - api.orders - INFO - Request completed in 109ms request_id=req-9a2e50ad
+2024-05-01 11:26:49,090 - api.orders - INFO - Request completed in 36ms request_id=req-7454b466
+2024-05-01 11:26:49,038 - worker.jobs - WARNING - Memory usage high: 902 MB of 1024 MB
+2024-05-01 11:27:45,166 - api.orders - INFO - Request completed in 318ms request_id=req-ff4891e5
+2024-05-01 11:28:37,968 - api.orders - INFO - Request completed in 355ms request_id=req-328776e7
+2024-05-01 11:28:37,929 - api.orders - INFO - Request completed in 314ms request_id=req-1ccacc27
+2024-05-01 11:29:50,307 - api.orders - INFO - Request completed in 22ms request_id=req-f03fdd9e
+2024-05-01 11:30:02,090 - api.orders - INFO - Request completed in 191ms request_id=req-85ed7361
+2024-05-01 11:32:19,978 - api.orders - INFO - Request completed in 183ms request_id=req-65c00537
+2024-05-01 11:33:35,682 - api.orders - INFO - Request completed in 283ms request_id=req-c48d2ae8
+2024-05-01 11:33:35,312 - api.orders - INFO - Request completed in 205ms request_id=req-c1ffb013
+2024-05-01 11:34:47,970 - api.orders - INFO - Request completed in 37ms request_id=req-af408461
+2024-05-01 11:35:15,026 - api.orders - INFO - Request completed in 298ms request_id=req-dd2cfb8a
+2024-05-01 11:37:10,929 - api.orders - INFO - Request completed in 179ms request_id=req-19cb589f
+2024-05-01 11:37:10,950 - api.orders - INFO - Request completed in 184ms request_id=req-ec38bcac
+2024-05-01 11:38:32,163 - api.orders - INFO - Request completed in 346ms request_id=req-a148fd28
+2024-05-01 11:39:07,789 - api.orders - INFO - Request completed in 250ms request_id=req-019bb872
+2024-05-01 11:41:47,793 - api.orders - INFO - Request completed in 80ms request_id=req-ccaccfab
+2024-05-01 11:41:47,892 - api.orders - INFO - Request completed in 384ms request_id=req-4d946a2d
+2024-05-01 11:41:47,683 - api.db - ERROR - Database connection failed for host db-03 request_id=req-7dc68447
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 11:43:08,896 - api.orders - INFO - Request completed in 380ms request_id=req-c8286793
+2024-05-01 11:43:08,998 - api.orders - INFO - Request completed in 311ms request_id=req-2b023a60
+2024-05-01 11:44:37,826 - api.orders - INFO - Request completed in 324ms request_id=req-11e3f79a
+2024-05-01 11:44:37,582 - api.orders - INFO - Request completed in 291ms request_id=req-76690750
+2024-05-01 11:45:05,409 - api.orders - INFO - Request completed in 77ms request_id=req-cd71ba82
+2024-05-01 11:45:05,136 - api.orders - INFO - Request completed in 314ms request_id=req-dee6a63c
+2024-05-01 11:45:05,809 - worker.jobs - WARNING - Memory usage high: 830 MB of 1024 MB
+2024-05-01 11:46:00,765 - api.orders - INFO - Request completed in 389ms request_id=req-8b5ab931
+2024-05-01 11:46:00,363 - api.orders - INFO - Request completed in 373ms request_id=req-d0e3a34b
+2024-05-01 11:48:22,021 - api.orders - INFO - Request completed in 356ms request_id=req-68dc5d44
+2024-05-01 11:48:22,474 - worker.jobs - WARNING - Memory usage high: 802 MB of 1024 MB
+<<< corrupted write: 0x9f 0xff >>>
+2024-05-01 11:49:13,901 - api.orders - INFO - Request completed in 215ms request_id=req-3346eee2
+2024-05-01 11:50:55,734 - api.orders - INFO - Request completed in 142ms request_id=req-ff43fc27
+2024-05-01 11:50:55,005 - api.orders - INFO - Request completed in 137ms request_id=req-c7173601
+2024-05-01 11:51:02,591 - api.orders - INFO - Request completed in 346ms request_id=req-d814e0f3
+2024-05-01 11:51:02,098 - api.orders - INFO - Request completed in 383ms request_id=req-545a3c02
+2024-05-01 11:52:38,722 - api.orders - INFO - Request completed in 59ms request_id=req-19ec0605
+2024-05-01 11:52:38,213 - api.orders - INFO - Request completed in 254ms request_id=req-36d32b32
+2024-05-01 11:53:19,151 - api.orders - INFO - Request completed in 171ms request_id=req-fa602213
+2024-05-01 11:54:59,664 - api.orders - INFO - Request completed in 314ms request_id=req-620104d1
+2024-05-01 11:54:59,452 - api.orders - INFO - Request completed in 170ms request_id=req-8489b0ac
+2024-05-01 11:55:48,280 - api.orders - INFO - Request completed in 186ms request_id=req-70d0a7ba
+<<< corrupted write: 0x9f 0xff >>>
+2024-05-01 11:55:48,911 - api.orders - INFO - Request completed in 142ms request_id=req-a2531ada
+2024-05-01 11:56:41,250 - api.orders - INFO - Request completed in 295ms request_id=req-d266908d
+2024-05-01 11:56:41,625 - api.orders - INFO - Request completed in 110ms request_id=req-e59c7a80
+2024-05-01 11:57:47,671 - api.orders - INFO - Request completed in 92ms request_id=req-22c92220
+2024-05-01 11:57:47,145 - api.orders - INFO - Request completed in 58ms request_id=req-3f8e5389
+2024-05-01 11:58:55,330 - api.orders - INFO - Request completed in 195ms request_id=req-60c736ba
+2024-05-01 11:58:55,074 - api.db - ERROR - Database connection failed for host db-01 request_id=req-2598514f
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 11:59:36,063 - api.orders - INFO - Request completed in 134ms request_id=req-29084bb5
+2024-05-01 11:59:36,257 - api.orders - INFO - Request completed in 397ms request_id=req-bb53759c
+2024-05-01 11:59:36,198 - api.db - ERROR - Database connection failed for host db-03 request_id=req-7cb7f801
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:00:30,118 - api.orders - INFO - Request completed in 269ms request_id=req-3ef2c3ff
+2024-05-01 12:01:17,480 - api.orders - INFO - Request completed in 247ms request_id=req-7a127f6c
+2024-05-01 12:02:55,103 - api.orders - INFO - Request completed in 128ms request_id=req-2f8ee42e
+2024-05-01 12:02:55,678 - api.db - ERROR - Database connection failed for host db-02 request_id=req-b23ff850
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:03:43,550 - api.orders - INFO - Request completed in 36ms request_id=req-7f4b4ca1
+2024-05-01 12:03:43,672 - api.orders - INFO - Request completed in 208ms request_id=req-570e2e61
+2024-05-01 12:04:12,169 - api.db - ERROR - Database connection failed for host db-03 request_id=req-0bf72fbf
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:05:30,277 - api.db - ERROR - Database connection failed for host db-02 request_id=req-7a1d5ad0
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:06:09,621 - api.orders - INFO - Request completed in 152ms request_id=req-efc48738
+2024-05-01 12:06:09,932 - api.orders - INFO - Request completed in 96ms request_id=req-44a157d5
+2024-05-01 12:06:09,259 - api.db - ERROR - Database connection failed for host db-02 request_id=req-748d31d3
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:07:11,385 - api.db - ERROR - Database connection failed for host db-03 request_id=req-93e7fb6d
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:08:44,242 - api.orders - INFO - Request completed in 349ms request_id=req-db821f6a
+2024-05-01 12:08:44,348 - api.db - ERROR - Database connection failed for host db-02 request_id=req-5ea7d26d
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:09:45,679 - api.orders - INFO - Request completed in 214ms request_id=req-fb476831
+2024-05-01 12:09:45,430 - api.db - ERROR - Database connection failed for host db-03 request_id=req-2feabbda
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:09:45,403 - api.auth - WARNING - Invalid token for user 'bob' request_id=req-b39676b9
+2024-05-01 12:10:04,870 - api.orders - INFO - Request completed in 252ms request_id=req-160d8020
+2024-05-01 12:10:04,712 - api.orders - INFO - Request completed in 63ms request_id=req-70575870
+2024-05-01 12:10:04,993 - api.db - ERROR - Database connection failed for host db-01 request_id=req-64fa2ba9
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:11:05,271 - api.orders - INFO - Request completed in 103ms request_id=req-22184aaf
+2024-05-01 12:11:05,824 - api.db - ERROR - Database connection failed for host db-03 request_id=req-14dc9079
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:12:12,823 - api.orders - INFO - Request completed in 251ms request_id=req-e72fd406
+2024-05-01 12:12:12,110 - api.orders - INFO - Request completed in 130ms request_id=req-e78da107
+2024-05-01 12:12:12,216 - api.db - ERROR - Database connection failed for host db-02 request_id=req-e6569845
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:13:43,406 - api.orders - INFO - Request completed in 178ms request_id=req-a91a291a
+2024-05-01 12:13:43,179 - api.orders - INFO - Request completed in 97ms request_id=req-7e06a3bf
+2024-05-01 12:13:43,674 - api.db - ERROR - Database connection failed for host db-01 request_id=req-2cdf287e
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:14:23,798 - api.orders - INFO - Request completed in 248ms request_id=req-a13e2841
+2024-05-01 12:14:23,132 - api.orders - INFO - Request completed in 305ms request_id=req-2e192ad2
+2024-05-01 12:14:23,986 - api.db - ERROR - Database connection failed for host db-03 request_id=req-119432a5
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:15:24,346 - api.orders - INFO - Request completed in 382ms request_id=req-b37e328c
+2024-05-01 12:16:45,766 - api.db - ERROR - Database connection failed for host db-01 request_id=req-6f3a708f
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:17:20,699 - api.db - ERROR - Database connection failed for host db-02 request_id=req-6d107b08
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:18:54,972 - api.orders - INFO - Request completed in 156ms request_id=req-b9bbcc93
+2024-05-01 12:18:54,420 - api.db - ERROR - Database connection failed for host db-03 request_id=req-715498ac
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:19:42,868 - api.db - ERROR - Database connection failed for host db-01 request_id=req-a41eafe6
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:20:56,629 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 2157 request_id=req-2f16ec9f
+2024-05-01 12:21:57,326 - api.orders - INFO - Request completed in 260ms request_id=req-b9b32fed
+2024-05-01 12:21:57,232 - api.orders - INFO - Request completed in 360ms request_id=req-66bb31ed
+2024-05-01 12:21:57,188 - api.db - ERROR - Database connection failed for host db-01 request_id=req-9b3717bd
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:22:20,527 - api.orders - INFO - Request completed in 188ms request_id=req-5f04c550
+2024-05-01 12:22:20,889 - api.db - ERROR - Database connection failed for host db-01 request_id=req-b11606e4
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:23:27,618 - api.db - ERROR - Database connection failed for host db-02 request_id=req-87d6e120
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:24:34,529 - api.orders - INFO - Request completed in 138ms request_id=req-57563e68
+2024-05-01 12:24:34,053 - api.db - ERROR - Database connection failed for host db-03 request_id=req-f0e22d4a
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:25:49,203 - api.orders - INFO - Request completed in 145ms request_id=req-75dbd995
+2024-05-01 12:25:49,087 - api.orders - INFO - Request completed in 248ms request_id=req-46a395df
+2024-05-01 12:25:49,497 - api.db - ERROR - Database connection failed for host db-03 request_id=req-f8f6f457
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:26:22,343 - api.orders - INFO - Request completed in 237ms request_id=req-bc4e01fb
+2024-05-01 12:26:22,942 - api.orders - INFO - Request completed in 384ms request_id=req-cd9504bc
+2024-05-01 12:26:22,224 - api.db - ERROR - Database connection failed for host db-03 request_id=req-a5c59340
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:27:33,810 - api.db - ERROR - Database connection failed for host db-03 request_id=req-af3a8c80
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:28:34,294 - api.db - ERROR - Database connection failed for host db-02 request_id=req-f5c02661
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:29:27,751 - api.orders - INFO - Request completed in 82ms request_id=req-3424d61f
+2024-05-01 12:29:27,644 - api.db - ERROR - Database connection failed for host db-01 request_id=req-54912153
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:30:29,623 - api.db - ERROR - Database connection failed for host db-01 request_id=req-b6b3dacd
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:31:45,812 - api.db - ERROR - Database connection failed for host db-01 request_id=req-b1e1e0ee
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:33:24,512 - api.db - ERROR - Database connection failed for host db-01 request_id=req-0bd6cdaf
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:34:24,811 - api.db - ERROR - Database connection failed for host db-01 request_id=req-0aa8a5f8
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:35:02,587 - api.db - ERROR - Database connection failed for host db-01 request_id=req-d9d0243c
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:36:46,747 - api.orders - INFO - Request completed in 61ms request_id=req-eb31f962
+2024-05-01 12:36:46,210 - api.db - ERROR - Database connection failed for host db-02 request_id=req-d8eacf31
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:37:55,758 - api.orders - INFO - Request completed in 397ms request_id=req-4bc781ef
+2024-05-01 12:37:55,871 - api.orders - INFO - Request completed in 61ms request_id=req-16ef29a5
+2024-05-01 12:37:55,660 - api.db - ERROR - Database connection failed for host db-01 request_id=req-58a557f7
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:38:39,645 - api.orders - INFO - Request completed in 52ms request_id=req-ce63dfa1
+2024-05-01 12:38:39,492 - api.db - ERROR - Database connection failed for host db-02 request_id=req-6853ac54
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:39:06,780 - api.orders - INFO - Request completed in 274ms request_id=req-a5a3bc34
+2024-05-01 12:39:06,990 - api.orders - INFO - Request completed in 164ms request_id=req-ac5a0a6e
+2024-05-01 12:39:06,378 - api.db - ERROR - Database connection failed for host db-03 request_id=req-bf65b669
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:40:26,210 - api.db - ERROR - Database connection failed for host db-01 request_id=req-37393608
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:41:36,527 - api.orders - INFO - Request completed in 24ms request_id=req-db506573
+2024-05-01 12:41:36,273 - api.orders - INFO - Request completed in 82ms request_id=req-acc02d38
+2024-05-01 12:41:36,022 - api.db - ERROR - Database connection failed for host db-03 request_id=req-01dc5bb4
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:42:10,815 - api.db - ERROR - Database connection failed for host db-03 request_id=req-3593fde0
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:43:00,247 - api.db - ERROR - Database connection failed for host db-02 request_id=req-2fcdaf17
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:44:15,202 - api.db - ERROR - Database connection failed for host db-01 request_id=req-282a2a2d
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:45:43,332 - api.db - ERROR - Database connection failed for host db-02 request_id=req-3d51f351
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:45:43,533 - api.payments - ERROR - Payment gateway timeout after 3000ms for order 2678 request_id=req-6c576d8e
+2024-05-01 12:45:43,677 - worker.jobs - WARNING - Memory usage high: 837 MB of 1024 MB
+2024-05-01 12:46:42,227 - api.orders - INFO - Request completed in 189ms request_id=req-1cdd2422
+2024-05-01 12:46:42,269 - api.orders - INFO - Request completed in 118ms request_id=req-3cf863fe
+2024-05-01 12:47:30,675 - api.orders - INFO - Request completed in 85ms request_id=req-05123a71
+2024-05-01 12:48:26,165 - api.orders - INFO - Request completed in 161ms request_id=req-ee5042d7
+2024-05-01 12:48:26,674 - api.orders - INFO - Request completed in 99ms request_id=req-833c2704
+2024-05-01 12:48:26,604 - api.db - ERROR - Database connection failed for host db-02 request_id=req-ae696fa4
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:49:17,131 - api.orders - INFO - Request completed in 277ms request_id=req-0dd51983
+2024-05-01 12:49:17,456 - api.orders - INFO - Request completed in 380ms request_id=req-bf7c99c1
+2024-05-01 12:49:17,698 - api.db - ERROR - Database connection failed for host db-03 request_id=req-6eb9eb2b
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:50:41,261 - api.orders - INFO - Request completed in 366ms request_id=req-b081abd1
+2024-05-01 12:50:41,537 - api.orders - INFO - Request completed in 331ms request_id=req-97aaf35f
+2024-05-01 12:50:41,044 - api.db - ERROR - Database connection failed for host db-02 request_id=req-4ade9d4a
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:51:03,339 - api.orders - INFO - Request completed in 145ms request_id=req-151dd64b
+2024-05-01 12:51:03,924 - api.orders - INFO - Request completed in 77ms request_id=req-8ec80cc5
+2024-05-01 12:51:03,116 - api.db - ERROR - Database connection failed for host db-02 request_id=req-aa416607
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:52:14,790 - api.orders - INFO - Request completed in 320ms request_id=req-a31a2e37
+2024-05-01 12:52:14,937 - api.db - ERROR - Database connection failed for host db-02 request_id=req-b073ac7d
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:53:50,275 - api.orders - INFO - Request completed in 175ms request_id=req-ffe01ce7
+2024-05-01 12:53:50,796 - api.orders - INFO - Request completed in 109ms request_id=req-fc538e29
+2024-05-01 12:53:50,069 - api.db - ERROR - Database connection failed for host db-01 request_id=req-225b0dde
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:54:10,116 - api.db - ERROR - Database connection failed for host db-02 request_id=req-b967cba8
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:55:07,544 - api.orders - INFO - Request completed in 356ms request_id=req-a4a3a5d0
+2024-05-01 12:55:07,003 - api.db - ERROR - Database connection failed for host db-02 request_id=req-56ebc875
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:56:46,908 - api.db - ERROR - Database connection failed for host db-01 request_id=req-ac1ff652
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:57:08,788 - api.orders - INFO - Request completed in 333ms request_id=req-5a94f348
+2024-05-01 12:57:08,205 - api.orders - INFO - Request completed in 367ms request_id=req-7ea4bfe5
+2024-05-01 12:57:08,082 - api.db - ERROR - Database connection failed for host db-01 request_id=req-14825007
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:58:55,346 - api.db - ERROR - Database connection failed for host db-03 request_id=req-04ab2203
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 12:59:47,617 - api.db - ERROR - Database connection failed for host db-02 request_id=req-8019792f
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 13:00:29,849 - api.orders - INFO - Request completed in 253ms request_id=req-6788749c
+2024-05-01 13:01:22,027 - api.orders - INFO - Request completed in 268ms request_id=req-bc65bfc5
+2024-05-01 13:01:22,435 - api.orders - INFO - Request completed in 98ms request_id=req-5f667b38
+2024-05-01 13:02:13,826 - api.orders - INFO - Request completed in 243ms request_id=req-09844593
+2024-05-01 13:05:46,165 - api.orders - INFO - Request completed in 117ms request_id=req-f6ef306e
+2024-05-01 13:05:46,583 - api.orders - INFO - Request completed in 350ms request_id=req-3d6975bb
+2024-05-01 13:06:16,820 - api.orders - INFO - Request completed in 395ms request_id=req-31167628
+2024-05-01 13:06:16,269 - api.orders - INFO - Request completed in 64ms request_id=req-f5809e7b
+2024-05-01 13:07:07,463 - api.orders - INFO - Request completed in 75ms request_id=req-f076b1ac
+2024-05-01 13:08:51,693 - api.orders - INFO - Request completed in 245ms request_id=req-df85dd61
+2024-05-01 13:08:51,975 - api.orders - INFO - Request completed in 256ms request_id=req-732bd008
+2024-05-01 13:09:19,650 - api.orders - INFO - Request completed in 384ms request_id=req-64c090ce
+2024-05-01 13:10:05,809 - api.orders - INFO - Request completed in 42ms request_id=req-99532290
+2024-05-01 13:11:47,120 - api.orders - INFO - Request completed in 82ms request_id=req-e9fec3d7
+2024-05-01 13:12:33,854 - api.orders - INFO - Request completed in 162ms request_id=req-31e864ec
+2024-05-01 13:12:33,370 - api.orders - INFO - Request completed in 161ms request_id=req-45d48730
+2024-05-01 13:12:33,679 - api.db - ERROR - Database connection failed for host db-02 request_id=req-9e233c90
+Traceback (most recent call last):
+  File "/srv/app/db/pool.py", line 88, in acquire
+    conn = self._connect(host)
+  File "/srv/app/db/pool.py", line 41, in _connect
+    raise OperationalError(f'could not connect to {host}')
+sqlalchemy.exc.OperationalError: could not connect to server: Connection refused
+2024-05-01 13:14:38,140 - api.orders - INFO - Request completed in 56ms request_id=req-9de87a13
+2024-05-01 13:14:38,418 - api.orders - INFO - Request completed in 356ms request_id=req-9133d268
+2024-05-01 13:14:38,599 - api.auth - WARNING - Invalid token for user 'dave' request_id=req-a9823fa7
+2024-05-01 13:15:53,736 - api.orders - INFO - Request completed in 169ms request_id=req-9b7d87de
+2024-05-01 13:15:53,820 - api.orders - INFO - Request completed in 333ms request_id=req-6440285b
+2024-05-01 13:16:06,820 - api.orders - INFO - Request completed in 358ms request_id=req-35fd16cc
+2024-05-01 13:17:18,583 - api.orders - INFO - Request completed in 357ms request_id=req-cc6c4ae1
+2024-05-01 13:18:53,913 - api.orders - INFO - Request completed in 157ms request_id=req-efa9b555
+2024-05-01 13:20:54,084 - api.orders - INFO - Request completed in 174ms request_id=req-86c0d7ce
+2024-05-01 13:20:54,412 - api.auth - WARNING - Invalid token for user 'bob' request_id=req-8703ed27
+2024-05-01 13:21:03,032 - api.orders - INFO - Request completed in 313ms request_id=req-30f4c4e8
+2024-05-01 13:22:42,613 - api.orders - INFO - Request completed in 191ms request_id=req-d69a1b31
+2024-05-01 13:22:42,761 - api.orders - INFO - Request completed in 381ms request_id=req-88deeeea
+2024-05-01 13:23:43,214 - api.orders - INFO - Request completed in 85ms request_id=req-46fa6aef
+2024-05-01 13:23:43,857 - api.orders - INFO - Request completed in 343ms request_id=req-515e22e0
+2024-05-01 13:25:31,058 - api.orders - INFO - Request completed in 222ms request_id=req-0a1d67a0
+2024-05-01 13:26:31,599 - api.orders - INFO - Request completed in 70ms request_id=req-ca0c8d2f
+2024-05-01 13:27:46,612 - api.orders - INFO - Request completed in 278ms request_id=req-03f91d80
+2024-05-01 13:28:18,631 - api.orders - INFO - Request completed in 328ms request_id=req-1a97c0de
+2024-05-01 13:28:18,744 - api.orders - INFO - Request completed in 344ms request_id=req-4f91904a
+2024-05-01 13:29:10,750 - api.orders - INFO - Request completed in 141ms request_id=req-c7a437ec
+2024-05-01 13:30:18,540 - api.orders - INFO - Request completed in 29ms request_id=req-8f1350c2
+2024-05-01 13:31:02,873 - api.orders - INFO - Request completed in 82ms request_id=req-e4f36497
+2024-05-01 13:31:02,888 - api.orders - INFO - Request completed in 47ms request_id=req-835ea45a
+2024-05-01 13:32:51,555 - api.orders - INFO - Request completed in 329ms request_id=req-54b47036
+2024-05-01 13:33:49,825 - api.orders - INFO - Request completed in 258ms request_id=req-5e32bc55
+2024-05-01 13:33:49,093 - api.orders - INFO - Request completed in 23ms request_id=req-c247e1de
+2024-05-01 13:34:22,370 - api.orders - INFO - Request completed in 292ms request_id=req-4c29d993
+2024-05-01 13:35:30,637 - api.orders - INFO - Request completed in 214ms request_id=req-23e2ed8f
+2024-05-01 13:37:57,656 - api.orders - INFO - Request completed in 212ms request_id=req-32c49d49
+2024-05-01 13:38:37,987 - api.orders - INFO - Request completed in 333ms request_id=req-4580d08f
+2024-05-01 13:39:26,714 - api.orders - INFO - Request completed in 120ms request_id=req-2279c6db
+2024-05-01 13:39:26,967 - api.orders - INFO - Request completed in 371ms request_id=req-edbc3729
+2024-05-01 13:40:22,647 - api.orders - INFO - Request completed in 234ms request_id=req-57da8caf
+2024-05-01 13:40:22,511 - api.orders - INFO - Request completed in 39ms request_id=req-6151b926
+2024-05-01 13:41:02,176 - api.orders - INFO - Request completed in 53ms request_id=req-62c49b24
+2024-05-01 13:41:02,438 - api.orders - INFO - Request completed in 355ms request_id=req-7312fa1c
+2024-05-01 13:44:12,688 - api.orders - INFO - Request completed in 205ms request_id=req-873ac7a0
+<<< corrupted write: 0x9f 0xff >>>
+2024-05-01 13:46:35,364 - api.orders - INFO - Request completed in 313ms request_id=req-c200caf6
+2024-05-01 13:49:13,503 - api.orders - INFO - Request completed in 293ms request_id=req-569ca039
+2024-05-01 13:50:07,151 - api.orders - INFO - Request completed in 321ms request_id=req-398d8e9a
+2024-05-01 13:50:07,234 - api.auth - WARNING - Invalid token for user 'carol' request_id=req-a6d8a099
+2024-05-01 13:52:11,088 - api.orders - INFO - Request completed in 148ms request_id=req-ef9b1ad8
+2024-05-01 13:53:38,241 - api.orders - INFO - Request completed in 70ms request_id=req-771674fb
+2024-05-01 13:53:38,681 - api.orders - INFO - Request completed in 211ms request_id=req-167df61a
+2024-05-01 13:54:11,529 - api.orders - INFO - Request completed in 69ms request_id=req-4c496af2
+2024-05-01 13:54:11,804 - api.orders - INFO - Request completed in 193ms request_id=req-c6b0ff66
+2024-05-01 13:56:50,657 - api.orders - INFO - Request completed in 390ms request_id=req-ab2d319c
+2024-05-01 13:56:50,482 - api.orders - INFO - Request completed in 256ms request_id=req-8a906f52
+2024-05-01 13:57:04,541 - api.orders - INFO - Request completed in 62ms request_id=req-140fe880
+2024-05-01 13:57:04,277 - api.orders - INFO - Request completed in 309ms request_id=req-184e6674
+2024-05-01 13:59:31,893 - api.orders - INFO - Request completed in 394ms request_id=req-1c4ff54c
+2024-05-01 13:59:31,515 - api.orders - INFO - Request completed in 87ms request_id=req-d88273eb
