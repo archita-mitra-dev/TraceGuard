@@ -3,7 +3,7 @@ from datetime import datetime
 from typing import Literal
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, UploadFile
-from sqlalchemy import func, select
+from sqlalchemy import case, func, select
 from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
@@ -17,6 +17,7 @@ from app.schemas import (
     LogEntryOut,
     LogSummaryOut,
     Page,
+    ServiceHealthItem,
     UploadSummaryOut,
 )
 from app.services.anomalies import run_detection
@@ -88,6 +89,35 @@ def logs_summary(
             select(LogEntry.environment, func.count()).where(*where).group_by(LogEntry.environment).order_by(func.count().desc())
         ).all()
     ]
+    health_rows = db.execute(
+        select(
+            Service.name,
+            func.count(LogEntry.id),
+            func.coalesce(func.sum(case((LogEntry.severity == "warning", 1), else_=0)), 0),
+            func.coalesce(func.sum(case((LogEntry.severity == "error", 1), else_=0)), 0),
+            func.coalesce(func.sum(case((LogEntry.severity == "critical", 1), else_=0)), 0),
+        )
+        .join(Service, Service.id == LogEntry.service_id, isouter=True)
+        .where(*where)
+        .group_by(Service.name)
+        .order_by(func.count(LogEntry.id).desc())
+    ).all()
+    service_health = []
+    for name, svc_total, warns, errs, crits in health_rows:
+        warns_i, errs_i, crits_i = int(warns or 0), int(errs or 0), int(crits or 0)
+        rate = round((errs_i + crits_i) / svc_total, 4) if svc_total else 0.0
+        status = "critical" if crits_i > 0 else "degraded" if errs_i > 0 else "warning" if warns_i > 0 else "healthy"
+        service_health.append(
+            ServiceHealthItem(
+                service=name or "unknown",
+                total=svc_total,
+                warnings=warns_i,
+                errors=errs_i,
+                critical=crits_i,
+                error_rate=rate,
+                status=status,
+            )
+        )
     first, last = db.execute(select(func.min(LogEntry.timestamp), func.max(LogEntry.timestamp)).where(*where)).one()
     groups = db.scalar(select(func.count(ErrorGroup.id)).where(ErrorGroup.project_id == project.id)) or 0
     return LogSummaryOut(
@@ -95,6 +125,7 @@ def logs_summary(
         by_severity={s: by_sev.get(s, 0) for s in ("debug", "info", "warning", "error", "critical")},
         by_service=by_service,
         by_environment=by_env,
+        service_health=service_health,
         first_timestamp=first,
         last_timestamp=last,
         error_group_count=groups,

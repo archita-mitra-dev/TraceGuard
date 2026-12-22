@@ -95,11 +95,22 @@ class CountItem(BaseModel):
     count: int
 
 
+class ServiceHealthItem(BaseModel):
+    service: str
+    total: int
+    warnings: int
+    errors: int
+    critical: int
+    error_rate: float
+    status: str
+
+
 class LogSummaryOut(BaseModel):
     total: int
     by_severity: dict[str, int]
     by_service: list[CountItem]
     by_environment: list[CountItem]
+    service_health: list[ServiceHealthItem] = []
     first_timestamp: UTCDatetime | None
     last_timestamp: UTCDatetime | None
     error_group_count: int

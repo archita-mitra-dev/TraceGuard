@@ -1,9 +1,10 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import type { ReactElement } from "react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, expect, test, vi } from "vitest";
-import type { ReactElement } from "react";
-import { Logs, Upload } from "./pages";
+import { Logs } from "../pages/Logs";
+import { Upload } from "./Upload";
 
 afterEach(cleanup);
 const show = (ui: ReactElement) =>

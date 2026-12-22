@@ -27,7 +27,10 @@ def test_junit_flow(client):
     for i, body in enumerate(["", '<failure message="x"/>', "", '<failure message="x"/>'], 1):
         assert send(i, body).status_code == 201
     assert send(1, "").status_code == 409
-    assert client.get("/api/v1/tests/flaky").json()[0]["transitions"] == 3
+    flaky = client.get("/api/v1/tests/flaky").json()
+    assert flaky[0]["transitions"] == 3
+    detail = client.get(f"/api/v1/tests/{flaky[0]['id']}").json()
+    assert detail["history"][0]["executed_at"].endswith(("Z", "+00:00"))
 
 
 def test_anomaly_to_incident_report(client):
@@ -39,8 +42,11 @@ def test_anomaly_to_incident_report(client):
             lines.append(f"{t:%Y-%m-%d %H:%M:%S},000 - api - ERROR - Database connection failed for host db-{i:02d}")
     assert client.post("/api/v1/logs/upload", files={"file": ("a.log", "\n".join(lines))}).status_code == 201
     assert client.get("/api/v1/anomalies").json()["total"] == 1
+    anomaly = client.get("/api/v1/anomalies").json()["items"][0]
+    assert anomaly["window_start"].endswith(("Z", "+00:00"))
     res = client.post("/api/v1/incidents", json={"title": "DB spike", "start": "2026-01-01T11:00:00", "end": "2026-01-01T12:00:00"})
     assert res.status_code == 201, res.text
+    assert res.json()["started_at"].endswith(("Z", "+00:00"))
     url = f"/api/v1/incidents/{res.json()['id']}/report"
     assert client.get(url).json()["confidence"] == "medium"
     assert "Possible cause" in client.get(url + "?format=markdown").text

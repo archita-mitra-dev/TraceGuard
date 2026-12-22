@@ -20,7 +20,10 @@ Id = uuid.UUID | None
 
 
 def row(obj) -> dict:
-    return {c.name: getattr(obj, c.name) for c in obj.__table__.columns}
+    return {
+        c.name: as_utc(v) if isinstance((v := getattr(obj, c.name)), datetime) else v
+        for c in obj.__table__.columns
+    }
 
 
 def found(obj):

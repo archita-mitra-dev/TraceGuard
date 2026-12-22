@@ -41,8 +41,17 @@ def test_logs_summary_matches_uploaded_content(client):
     assert s["total"] == 14
     assert s["by_severity"]["error"] == 7 and s["by_severity"]["info"] == 7
     assert {x["name"]: x["count"] for x in s["by_service"]} == {"api.db": 5, "api.orders": 7, "api.payments": 2}
+    health = {h["service"]: h for h in s["service_health"]}
+    assert health["api.orders"]["status"] == "healthy" and health["api.orders"]["error_rate"] == 0.0
+    assert health["api.db"]["status"] == "degraded" and health["api.db"]["errors"] == 5
     assert s["error_group_count"] == 2
     assert s["first_timestamp"].startswith("2024-05-01T10:00:00")
+
+
+def test_system_config_exposes_non_secret_settings(client):
+    cfg = client.get("/api/v1/system/config").json()
+    assert {"environment", "demo_mode", "max_upload_mb", "max_log_lines", "log_retention_days", "rate_limit_per_minute", "database_dialect"} <= set(cfg)
+    assert "database_url" not in cfg
 
 
 def test_manual_format_selection_and_unknown_format(client):
